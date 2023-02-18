@@ -1,1 +1,1 @@
-![](https://github.com/yuanzhenglin/hw4)
+![](https://github.com/yuanzhenglin/hw4/blob/main/q2.png)
