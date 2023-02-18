@@ -1,1 +1,1 @@
-![](https://github.com/yuanzhenglin/hw4/blob/main/test.html)
+![](https://github.com/yuanzhenglin/hw4/blob/main/newplot.png)
